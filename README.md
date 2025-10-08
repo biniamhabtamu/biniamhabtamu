@@ -1,6 +1,6 @@
 <h1 align="center">Hi there 👋, I'm Biniam Habtamu</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=0891B2&center=true&vCenter=true&width=435&lines=FullStack+Developer;Electrical+and+Computer+Engineering+Student;React+%2B+Tailwind+Enthusiast;Always+Learning+New+Techs!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=0891B2&center=true&vCenter=true&width=435&lines=FullStack+Developer;Computer+Engineering;React+%2B+Tailwind+Enthusiast;Always+Learning+New+Techs!" alt="Typing SVG" />
 </p>
 
 ---
