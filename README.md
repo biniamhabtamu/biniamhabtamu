@@ -1,13 +1,13 @@
 <h1 align="center">Hi there 👋, I'm Biniam Habtamu</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=0891B2&center=true&vCenter=true&width=435&lines=Frontend+Developer;Computer+Science+Student;React+%2F+Tailwind+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=0891B2&center=true&vCenter=true&width=435&lines=Frontend+Developer;Electrical+and Computer engineering+Student;React+%2F+Tailwind+Enthusiast" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-Hello! I'm **Biniam Habtamu**, a passionate and dedicated **Frontend Developer** from **Ethiopia 🇪🇹**, currently studying **Computer Science at Dire Dawa University**.
+Hello! I'm **Biniam Habtamu**, a passionate and dedicated **FullStack Developer** from **Ethiopia 🇪🇹**, currently studying **Electrical Enginering at Anonymous  University**.
 
 I love turning complex ideas into clean, responsive, and user-friendly interfaces using modern frontend technologies. I'm currently focused on **React.js**, **Tailwind CSS**, and exploring tools like **Vite**, **Firebase**, and **API integrations**.
 
