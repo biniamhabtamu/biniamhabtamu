@@ -1,80 +1,171 @@
-<h1 align="center">Hi there 👋, I'm Biniam Habtamu</h1>
+# Hi there 👋, I'm Biniam Habtamu
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=0891B2&center=true&vCenter=true&width=435&lines=FullStack+Developer;Computer+Engineering;React+%2B+Tailwind+Enthusiast;Always+Learning+New+Techs!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=0891B2&center=true&vCenter=true&width=600&lines=FullStack+Developer;Mobile+App+Developer;AI+Powered+Application+Builder;80%2B+Projects+Completed;Always+Building+and+Learning!" alt="Typing SVG" />
 </p>
 
 ---
 
-### 👨‍💻 About Me  
+## 👨‍💻 About Me
 
-Hello! I'm **Biniam Habtamu**, a passionate **FullStack Developer** and **Electrical & Computer Engineering Student** from **Ethiopia 🇪🇹**.  
+Hello! I'm **Biniam Habtamu**, a passionate **Full Stack Developer** and **Mobile Application Developer** from **Ethiopia 🇪🇹**.
 
-I love building clean, responsive, and user-friendly web applications using modern technologies. My main focus is on **React.js**, **Tailwind CSS**, **Vite**, and **Firebase**, while constantly exploring **AI-powered features** and advanced **API integrations**.
+Over the years, I have successfully worked on **80+ software projects**, ranging from educational platforms to business management systems and AI-powered applications.
 
-💡 *I believe technology should be both beautiful and functional.*
+I enjoy transforming ideas into real-world solutions that are scalable, user-friendly, and impactful.
+
+### 🚀 My Expertise
+
+* 🌐 Full Stack Web Development
+* 📱 Mobile Application Development
+* 🤖 AI-Powered Applications
+* 💬 Real-Time Chat Applications
+* 🏨 Hotel Management Systems
+* 🏢 Business Management Platforms
+* 🎓 Educational Technology Solutions
+* 📊 Admin Dashboards & Analytics
+* 🔐 Authentication & Security Systems
+* ☁️ Cloud-Based Applications
+
+### 💡 What Makes Me Different
+
+I specialize in building software that solves real problems. My projects focus on:
+
+* Educational Content & Learning Platforms
+* Student Information Systems
+* Hotel Management Systems
+* Business & Inventory Management Solutions
+* AI Assistants & Smart Applications
+* Chat & Communication Platforms
+* Productivity and Automation Tools
+* E-Commerce Platforms
+
+I believe technology should be innovative, practical, and accessible to everyone.
 
 ---
 
-### 🔭 What I’m Currently Working On  
+## 🔭 Currently Working On
 
-- 🚀 Building modern and scalable **Frontend Projects**
-- 🎨 Designing **interactive UIs** with React + Tailwind  
-- 🤖 Exploring **AI Integration** in web apps  
-- 🕒 Creating personal **Productivity & Time Management Tools**  
-- 🛍️ Developing **E-Commerce Templates** for small businesses  
-
----
-
-### 🤝 Open to Collaborations On  
-
-- 🛒 **E-commerce Projects** — modern UI, smooth UX, real-time updates  
-- 🤖 **AI-Powered Applications** — chatbots, smart search, recommender systems  
-- 📱 **Responsive Web Apps** — React, Vite, Tailwind  
-- 📊 **Admin Dashboards** & **Analytics Tools**  
-- 🎓 **Educational Platforms** — interactive quizzes, course portals, study assistants  
+* 🤖 Advanced AI-Powered Applications
+* 📱 Cross-Platform Mobile Apps
+* 🎓 Educational Technology Platforms
+* 💬 Real-Time Messaging Systems
+* 🌍 Scalable Full Stack Applications
+* 🚀 SaaS Products for Businesses
 
 ---
 
-### 🛠️ Tech Stack  
+## 🤝 Open to Collaborations
+
+I am interested in collaborating on:
+
+* AI & Machine Learning Projects
+* Educational Technology Solutions
+* Mobile Applications
+* Full Stack Web Applications
+* Startup Products & MVP Development
+* Business Management Systems
+* Hotel & Reservation Platforms
+* Open Source Projects
+
+---
+
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,redux,nodejs,express,mongodb,mysql,django,java,cpp,python,git,github,vscode,figma,docker,postman,vercel,netlify" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs,express,mongodb,mysql,firebase,django,java,cpp,python,git,github,docker,figma,postman,vscode,vercel,netlify" alt="Tech Stack" />
 </p>
 
+### Frontend
+
+* React.js
+* Next.js
+* JavaScript (ES6+)
+* TypeScript
+* Tailwind CSS
+* Bootstrap
+* Vite
+
+### Backend
+
+* Node.js
+* Express.js
+* Django
+* REST APIs
+* Firebase
+
+### Database
+
+* MongoDB
+* MySQL
+* Firebase Firestore
+
+### Mobile Development
+
+* React Native
+* Android Development
+
+### AI & Tools
+
+* OpenAI APIs
+* AI Chatbots
+* Prompt Engineering
+* Git & GitHub
+* Docker
+* Postman
+
 ---
 
-### 📈 GitHub Stats  
+## 📊 Professional Highlights
+
+🏆 Completed **80+ Projects**
+
+🎓 Developed multiple **Educational Platforms**
+
+🏨 Built **Hotel Management Systems**
+
+🏢 Created **Business Management Solutions**
+
+🤖 Developed **AI-Powered Applications**
+
+💬 Built **Real-Time Chat Applications**
+
+🌍 Passionate about creating technology that impacts lives
+
+---
+
+## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=biniamhabtamu&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=biniamhabtamu&show_icons=true&theme=tokyonight&count_private=true" />
   <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=biniamhabtamu&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=biniamhabtamu&theme=tokyonight" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=biniamhabtamu&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=biniamhabtamu&layout=compact&theme=tokyonight" />
 </p>
 
 ---
 
-### 📫 How to Reach Me  
+## 📫 Contact Me
 
-- 📍 **Location:** Ethiopia  
-- ✉️ **Email:** [BiniamHabtamu320@gmail.com](mailto:BiniamHabtamu320@gmail.com)  
-- 🌐 **Portfolio:** *Coming Soon*  
-- 🐦 [Twitter/X](https://x.com/biniamhabtamu)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/biniamhabtamu)  
-- 📸 [Instagram](https://instagram.com/biniamhabtamu)  
+📍 Ethiopia
+
+✉️ [BiniamHabtamu320@gmail.com](mailto:BiniamHabtamu320@gmail.com)
+
+🐦 Twitter/X: https://x.com/biniamhabtamu
+
+💼 LinkedIn: https://www.linkedin.com/in/biniamhabtamu
+
+📸 Instagram: https://instagram.com/biniamhabtamu
+
+🌐 Portfolio: Coming Soon
 
 ---
 
-### 🌐 Connect With Me  
+## 🌟 Motto
+
+> "Building innovative software, solving real-world problems, and continuously learning new technologies."
 
 <p align="center">
-  <a href="https://github.com/biniamhabtamu" target="_blank"><img src="https://img.shields.io/github/followers/biniamhabtamu?label=GitHub&style=for-the-badge&logo=github&color=333" /></a>
-  <a href="https://x.com/biniamhabtamu" target="_blank"><img src="https://img.shields.io/twitter/follow/biniamhabtamu?label=Twitter&style=for-the-badge&logo=twitter&color=1DA1F2" /></a>
-  <a href="https://linkedin.com/in/biniamhabtamu" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" /></a>
-  <a href="https://instagram.com/biniamhabtamu" target="_blank"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  🚀 Full Stack Developer | 📱 Mobile App Developer | 🤖 AI Enthusiast
 </p>
-
----
-
-<p align="center">✨ "Always learning. Always building. Let’s make the web better together!" ✨</p>
