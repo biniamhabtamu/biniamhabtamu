@@ -134,7 +134,7 @@ Future software company focused on delivering modern digital solutions including
 
 ---
 
-# 🎯 2026 Goals
+# 🎯  Goals
 
 - 🚀 Launch Dire Digital Solution
 - 📱 Publish production mobile apps
