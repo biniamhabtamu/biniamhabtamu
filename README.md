@@ -1,171 +1,170 @@
-# Hi there 👋, I'm Biniam Habtamu
+# Hi, I'm Biniam Habtamu 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=0891B2&center=true&vCenter=true&width=600&lines=FullStack+Developer;Mobile+App+Developer;AI+Powered+Application+Builder;80%2B+Projects+Completed;Always+Building+and+Learning!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0EA5E9&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Mobile+Application+Developer;Building+Software+That+Solves+Real+Problems;Founder+of+Dire+Digital+Solution;Always+Learning+Always+Building" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+# 💻 About Me
 
-Hello! I'm **Biniam Habtamu**, a passionate **Full Stack Developer** and **Mobile Application Developer** from **Ethiopia 🇪🇹**.
+I'm a Full Stack & Mobile Application Developer from Ethiopia 🇪🇹 passionate about building software that creates real impact.
 
-Over the years, I have successfully worked on **80+ software projects**, ranging from educational platforms to business management systems and AI-powered applications.
+I enjoy turning ideas into complete digital products—from planning and UI design to backend architecture and mobile deployment.
 
-I enjoy transforming ideas into real-world solutions that are scalable, user-friendly, and impactful.
-
-### 🚀 My Expertise
-
-* 🌐 Full Stack Web Development
-* 📱 Mobile Application Development
-* 🤖 AI-Powered Applications
-* 💬 Real-Time Chat Applications
-* 🏨 Hotel Management Systems
-* 🏢 Business Management Platforms
-* 🎓 Educational Technology Solutions
-* 📊 Admin Dashboards & Analytics
-* 🔐 Authentication & Security Systems
-* ☁️ Cloud-Based Applications
-
-### 💡 What Makes Me Different
-
-I specialize in building software that solves real problems. My projects focus on:
-
-* Educational Content & Learning Platforms
-* Student Information Systems
-* Hotel Management Systems
-* Business & Inventory Management Solutions
-* AI Assistants & Smart Applications
-* Chat & Communication Platforms
-* Productivity and Automation Tools
-* E-Commerce Platforms
-
-I believe technology should be innovative, practical, and accessible to everyone.
+Currently I'm focused on building scalable software products for education and businesses while preparing to launch **Dire Digital Solution**, my software company.
 
 ---
 
-## 🔭 Currently Working On
+# 🚀 What I Build
 
-* 🤖 Advanced AI-Powered Applications
-* 📱 Cross-Platform Mobile Apps
-* 🎓 Educational Technology Platforms
-* 💬 Real-Time Messaging Systems
-* 🌍 Scalable Full Stack Applications
-* 🚀 SaaS Products for Businesses
-
----
-
-## 🤝 Open to Collaborations
-
-I am interested in collaborating on:
-
-* AI & Machine Learning Projects
-* Educational Technology Solutions
-* Mobile Applications
-* Full Stack Web Applications
-* Startup Products & MVP Development
-* Business Management Systems
-* Hotel & Reservation Platforms
-* Open Source Projects
+- 📱 Mobile Applications
+- 🌐 Full Stack Web Applications
+- 🤖 AI-Powered Software
+- 🏢 Business Management Systems
+- 🏨 Hotel & Restaurant Systems
+- 📚 Educational Platforms
+- 📊 ERP & Inventory Systems
+- 📈 Admin Dashboards
+- 🔐 Authentication Systems
+- ☁️ Cloud Applications
 
 ---
 
-## 🛠️ Tech Stack
+# ⭐ Featured Projects
+
+### 📚 Fresh-Hub
+An educational platform helping Ethiopian university students prepare for exams through chapter-based notes, practice questions, premium learning content, analytics, and mobile learning.
+
+---
+
+### 🏢 Ethio System Management
+
+A growing collection of management systems including:
+
+- Hotel Management
+- Restaurant Management
+- Furniture Management
+- Gym Management
+- Inventory Management
+- Business ERP
+- Point of Sale
+
+---
+
+### 🤖 AI Applications
+
+Building AI-powered assistants and productivity tools using modern APIs to improve business workflows and learning experiences.
+
+---
+
+### 🚀 Dire Digital Solution
+
+Future software company focused on delivering modern digital solutions including:
+
+- Mobile Apps
+- SaaS Platforms
+- Enterprise Systems
+- Custom Software
+- Website Development
+
+---
+
+# 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs,express,mongodb,mysql,firebase,django,java,cpp,python,git,github,docker,figma,postman,vscode,vercel,netlify" alt="Tech Stack" />
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,bootstrap,nodejs,express,mongodb,mysql,firebase,python,java,cpp,git,github,docker,figma,postman,vercel,vscode"/>
+
 </p>
 
 ### Frontend
 
-* React.js
-* Next.js
-* JavaScript (ES6+)
-* TypeScript
-* Tailwind CSS
-* Bootstrap
-* Vite
+- React.js
+- Next.js
+- TypeScript
+- JavaScript
+- Tailwind CSS
+- Bootstrap
+- Vite
 
 ### Backend
 
-* Node.js
-* Express.js
-* Django
-* REST APIs
-* Firebase
+- Node.js
+- Express.js
+- REST APIs
+- Firebase
 
 ### Database
 
-* MongoDB
-* MySQL
-* Firebase Firestore
+- MongoDB
+- MySQL
+- Firestore
 
-### Mobile Development
+### Mobile
 
-* React Native
-* Android Development
-
-### AI & Tools
-
-* OpenAI APIs
-* AI Chatbots
-* Prompt Engineering
-* Git & GitHub
-* Docker
-* Postman
+- React Native
+- Capacitor Android Apps
 
 ---
 
-## 📊 Professional Highlights
-
-🏆 Completed **80+ Projects**
-
-🎓 Developed multiple **Educational Platforms**
-
-🏨 Built **Hotel Management Systems**
-
-🏢 Created **Business Management Solutions**
-
-🤖 Developed **AI-Powered Applications**
-
-💬 Built **Real-Time Chat Applications**
-
-🌍 Passionate about creating technology that impacts lives
-
----
-
-## 📈 GitHub Stats
+# 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=biniamhabtamu&show_icons=true&theme=tokyonight&count_private=true" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=biniamhabtamu&theme=tokyonight" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=biniamhabtamu&layout=compact&theme=tokyonight" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=biniamhabtamu&show_icons=true&theme=tokyonight&count_private=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biniamhabtamu&layout=compact&theme=tokyonight"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=biniamhabtamu&theme=tokyonight"/>
+
 </p>
 
 ---
 
-## 📫 Contact Me
+# 🌱 Currently Learning
 
-📍 Ethiopia
-
-✉️ [BiniamHabtamu320@gmail.com](mailto:BiniamHabtamu320@gmail.com)
-
-🐦 Twitter/X: https://x.com/biniamhabtamu
-
-💼 LinkedIn: https://www.linkedin.com/in/biniamhabtamu
-
-📸 Instagram: https://instagram.com/biniamhabtamu
-
-🌐 Portfolio: Coming Soon
+- Artificial Intelligence
+- Software Architecture
+- SaaS Engineering
+- Cloud Deployment
+- System Design
+- Clean Code
+- Product Management
 
 ---
 
-## 🌟 Motto
+# 🎯 2026 Goals
 
-> "Building innovative software, solving real-world problems, and continuously learning new technologies."
+- 🚀 Launch Dire Digital Solution
+- 📱 Publish production mobile apps
+- 🌍 Reach thousands of active users
+- 💼 Work with businesses across Ethiopia
+- ⭐ Contribute more open-source projects
+
+---
+
+# 🤝 Let's Connect
+
+📍 Ethiopia
+
+📧 BiniamHabtamu320@gmail.com
+
+💼 LinkedIn  
+https://linkedin.com/in/biniamhabtamu
+
+𝕏 Twitter  
+https://x.com/biniamhabtamu
+
+📷 Instagram  
+https://instagram.com/biniamhabtamu
+
+---
+
+> *"I don't just write code—I build software that solves real problems."*
 
 <p align="center">
-  🚀 Full Stack Developer | 📱 Mobile App Developer | 🤖 AI Enthusiast
+
+⭐ Thanks for visiting my profile!
+
 </p>
