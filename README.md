@@ -1,235 +1,212 @@
-# Hi, I'm Biniam Habtamu 👋
+# 👋 Hi, I'm Biniam Habtamu
 
-<div align="center">
+\<div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0EA5E9&center=true&vCenter=true&width=800&lines=Full-Stack+%26+Mobile+Developer;Founder+%26+CEO+of+Dire+Digital+Solution;Building+Products+That+Solve+Real+Problems;Education+Tech+%7C+Business+Systems+%7C+AI;Think+Big.+Build+Smart.+Keep+Growing." alt="Typing SVG" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=0EA5E9&center=true&vCenter=true&width=850&lines=Full-Stack+%26+Mobile+Developer;Founder+%26+CEO+of+Dire+Digital+Solution;Building+Real-World+Software+Products;Education+Technology+%7C+Business+Systems;Think+Big.+Build+Smart.+Keep+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&pause=1000\&color=0EA5E9\&center=true\&vCenter=true\&width=850\&lines=Full-Stack+%26+Mobile+Developer;Founder+%26+CEO+of+Dire+Digital+Solution;Building+Real-World+Software+Products;Education+Technology+%7C+Business+Systems;Think+Big.+Build+Smart.+Keep+Growing)." alt="Typing SVG" />
 
-  <br/>
+\<br/>
 
-  <img src="https://img.shields.io/badge/Role-Software%20Developer-0EA5E9?style=for-the-badge" alt="Software Developer"/>
-  <img src="https://img.shields.io/badge/Founder-Dire%20Digital%20Solution-111827?style=for-the-badge" alt="Dire Digital Solution"/>
-  <img src="https://img.shields.io/badge/Location-Ethiopia-16A34A?style=for-the-badge" alt="Ethiopia"/>
+\<img src="[https://img.shields.io/badge/Full--Stack_Developer-0EA5E9?style=for-the-badge&logo=code&logoColor=white](https://img.shields.io/badge/Full--Stack_Developer-0EA5E9?style=for-the-badge\&logo=code\&logoColor=white)" alt="Full-Stack Developer" />
+\<img src="[https://img.shields.io/badge/Mobile_Developer-16A34A?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/Mobile_Developer-16A34A?style=for-the-badge\&logo=android\&logoColor=white)" alt="Mobile Developer" />
+\<img src="[https://img.shields.io/badge/Founder-Dire_Digital_Solution-111827?style=for-the-badge](https://img.shields.io/badge/Founder-Dire_Digital_Solution-111827?style=for-the-badge)" alt="Founder" />
+\<img src="[https://img.shields.io/badge/Location-Ethiopia-EFBF04?style=for-the-badge](https://img.shields.io/badge/Location-Ethiopia-EFBF04?style=for-the-badge)" alt="Ethiopia" />
 
-  <br/><br/>
+\<br/>\<br/>
 
-  **I turn ideas into digital products that help people learn, businesses grow, and teams work smarter.**
+**I turn ideas into digital products that help people learn, businesses grow, and teams work smarter.**
 
-  [LinkedIn](https://linkedin.com/in/biniamhabtamu) · [GitHub](https://github.com/biniamhabtamu) · [Email](mailto:BiniamHabtamu320@gmail.com)
+[LinkedIn](https://linkedin.com/in/biniamhabtamu) · [GitHub](https://github.com/biniamhabtamu) · [Email](mailto\:BiniamHabtamu320@gmail.com)
 
-</div>
+\</div>
 
 ---
 
 ## 💻 About Me
 
-I'm **Biniam Habtamu**, a Full-Stack and Mobile Application Developer from Ethiopia 🇪🇹, an Electrical and Computer Engineering student, and the founder of **Dire Digital Solution**.
+I'm **Biniam Habtamu**, a Full-Stack and Mobile Developer from Ethiopia 🇪🇹, an Electrical and Computer Engineering student, and the Founder & CEO of **Dire Digital Solution (DDS)**.
 
-I enjoy taking an idea from concept to implementation — understanding the problem, designing the user experience, developing the application, connecting the backend, and testing the final product.
+I enjoy transforming ideas into working software — from understanding a problem and designing the user experience to developing the frontend, building backend APIs, managing databases, testing, and deployment.
 
-My focus is on building practical, maintainable software that solves real-world problems, especially in education and business management.
+My focus is on building **practical, user-friendly, and maintainable software** that solves real problems, particularly in education technology and business management.
 
 - 🚀 Building digital products from idea to implementation.
-- 📱 Developing mobile applications and responsive web platforms.
+- 🌐 Developing modern web applications and responsive websites.
+- 📱 Building mobile applications with React and Capacitor.
 - 🏢 Creating business management systems and administrative dashboards.
-- 🎓 Building technology that supports Ethiopian university students.
-- 🤖 Exploring AI-powered applications and developer productivity.
-- 📈 Growing Dire Digital Solution through useful products and real client relationships.
+- 🎓 Developing technology for Ethiopian university students.
+- 🤖 Exploring AI-powered applications and automation.
+- 💼 Growing Dire Digital Solution through useful products and meaningful client relationships.
 
-> **My philosophy:** Build with purpose. Focus on users. Improve through execution.
-
----
-
-## 🚀 What I Build
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Web & Mobile Development</h3>
-      <ul>
-        <li>Full-stack web applications</li>
-        <li>Android applications</li>
-        <li>Responsive business websites</li>
-        <li>Admin dashboards</li>
-        <li>Authentication and user management</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏢 Business Technology</h3>
-      <ul>
-        <li>Point-of-sale systems</li>
-        <li>Inventory and sales management</li>
-        <li>Gym management systems</li>
-        <li>Hotel and café websites</li>
-        <li>ERP and business workflows</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 Education Technology</h3>
-      <ul>
-        <li>Learning platforms</li>
-        <li>Exam preparation systems</li>
-        <li>Practice questions and assessments</li>
-        <li>Student-focused mobile experiences</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 AI & Modern Software</h3>
-      <ul>
-        <li>AI-powered applications</li>
-        <li>API integrations</li>
-        <li>Automation and productivity tools</li>
-        <li>Cloud-connected applications</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+> **My philosophy:** Think big. Build smart. Keep growing.
 
 ---
 
-## ⭐ Featured Projects
+## 🚀 Featured Projects
 
-### 🎓 Fresh-Hub — Education Technology
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-An educational platform designed to help Ethiopian university students prepare for exams and access learning resources.
+### 🎓 Fresh-Hub
 
-**Key areas:**
-- University study materials and practice questions.
-- Exam preparation and interactive learning.
-- Premium learning features.
-- Student accounts and learning experiences.
-- Mobile application development with React, Vite, Firebase, and Capacitor.
+**Education Technology**
 
-**Mission:** Make useful educational resources more accessible to university students.
+An educational platform designed to help Ethiopian university students access learning resources and prepare for examinations.
 
----
+**Key features and areas:**
+
+- 📚 Study materials and handouts.
+- 📝 Practice questions and exam preparation.
+- 🎯 Interactive learning experiences.
+- ⭐ Premium learning features.
+- 📱 Android application.
+
+**Tech:** React, Vite, Firebase, Capacitor
+
+\</td>
+\<td width="50%" valign="top">
 
 ### 🏋️ Gym Management System
 
-A management solution designed to simplify daily gym operations for owners and improve the experience for gym members.
+**Business Management**
 
-**Key areas:**
-- Gym administration dashboard.
-- Customer-facing application.
-- Member and membership management.
-- Organized business information and workflows.
-- Backend integration.
+A management solution built to simplify gym operations for owners and improve the experience for gym members.
 
-**Goal:** Help gym owners manage their operations more efficiently with a simple, user-friendly system.
+**Key features and areas:**
+
+- 📊 Administrative dashboard.
+- 👥 Customer and membership management.
+- 📱 Customer-facing application.
+- ⚙️ Backend and database integration.
+- 🔄 Organized management workflows.
+
+**Focus:** Simple, practical software for a single gym business.
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🏨 Hotel Management System
+
+**Hospitality Technology**
+
+A full-stack system designed to manage hotel operations and maintain accurate reservation and financial records.
+
+**Key features and areas:**
+
+- 🛏️ Room availability and reservations.
+- 🔑 Check-in and checkout workflows.
+- 💳 Payments, ledgers, and outstanding balances.
+- 🧹 Room occupancy and cleaning status.
+- 📈 Operational reports.
+- 🔒 Prevention of conflicting room bookings.
+
+**Tech:** React, Node.js, Express, MongoDB
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🏪 Smart Shop
+
+**Retail & Inventory Management**
+
+A point-of-sale and inventory management application designed to organize everyday retail operations.
+
+**Key features and areas:**
+
+- 🛒 Sales and transaction management.
+- 📦 Product and stock tracking.
+- 💰 Customer debt management.
+- 📊 Sales reports and business insights.
+- 🏬 Shop-specific data separation.
+
+**Tech:** React, JavaScript, Firebase / backend integrations
+
+\</td>
+\</tr>
+\</table>
+
+### 🌐 Hotel & Café Websites
+
+Modern website experiences for hospitality and food-service businesses, featuring responsive layouts, hotel room presentations, café menus, image galleries, and reservation inquiry interfaces.
+
+### 💡 Other Areas I Build In
+
+- Point-of-sale and inventory systems.
+- Gym, hotel, and restaurant management software.
+- Business administration and ERP solutions.
+- Educational platforms and student tools.
+- Custom web applications and mobile apps.
+
+*These projects reflect my development work and product-building direction. Visit my repositories to explore available source code and implementation details.*
 
 ---
 
-### 🏪 Smart Shop — Business Management
+## 🏢 Dire Digital Solution
 
-A point-of-sale and inventory management solution designed for retail businesses.
+\<div align="center">
 
-**Key areas:**
-- Sales and transaction management.
-- Product and inventory tracking.
-- Customer debt management.
-- Business reporting.
-- Multi-shop data separation.
+\<img src="[https://img.shields.io/badge/DIRE_DIGITAL_SOLUTION-DDS-0EA5E9?style=for-the-badge](https://img.shields.io/badge/DIRE_DIGITAL_SOLUTION-DDS-0EA5E9?style=for-the-badge)" alt="Dire Digital Solution" />
 
-**Goal:** Make everyday shop operations easier to manage and understand.
+### Turning Business Ideas into Digital Solutions.
 
----
+\</div>
 
-### 🏨 Hotel & ☕ Café Website Collection
+**Dire Digital Solution (DDS)** is my software business, focused on creating digital products that help businesses improve their operations, serve customers, and establish a stronger digital presence.
 
-A collection of modern website projects developed for hospitality and food-service businesses.
+Our areas of focus include:
 
-**Key areas:**
-- Responsive hotel and café pages.
-- Room listings and room details.
-- Hotel facilities and image galleries.
-- Café menu presentation.
-- Reservation inquiry interfaces.
-- Reusable React components.
-
-**Goal:** Help local businesses establish a professional online presence.
-
----
-
-### 🏢 Ethio System Management
-
-A growing collection of business management solutions designed around practical operational needs.
-
-Areas of interest include:
-
-- Hotel management.
-- Restaurant management.
-- Gym management.
-- Furniture and inventory management.
-- Point-of-sale systems.
-- Business administration and ERP.
-
----
-
-## 🏆 Building Through Dire Digital Solution
-
-<div align="center">
-
-  <h3>🚀 Dire Digital Solution</h3>
-
-  <p><strong>Turning Business Ideas into Digital Solutions.</strong></p>
-
-  <p>
-    A software business focused on developing websites, mobile applications, business management systems, and custom digital products.
-  </p>
-
-</div>
-
-My long-term vision is to build a trusted technology company that helps businesses across Ethiopia and beyond adopt useful, accessible, and reliable digital solutions.
-
-**Areas of focus:**
-
-- 🌐 Business websites and digital presence.
-- 📱 Mobile applications.
+- 🌐 Business websites and web applications.
+- 📱 Mobile application development.
 - 🏢 Custom business management systems.
-- 📊 Inventory, sales, and administrative software.
+- 📊 Sales, inventory, and administrative software.
+- 🏨 Hospitality and restaurant technology.
 - ☁️ Cloud-connected products and SaaS opportunities.
-- 🤖 AI-powered tools and workflow improvements.
+- 🤖 AI-powered tools and workflow automation.
+
+My long-term vision is to build a trusted technology company serving businesses across Ethiopia and beyond.
 
 ---
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+\<div align="center">
 
-  <h3>Languages, Frameworks & Tools</h3>
+### Technologies I Work With
 
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,ts,js,tailwind,bootstrap,nodejs,express,mongodb,mysql,firebase,python,java,cpp,git,github,docker,figma,postman,vercel,vscode&perline=11" alt="Technology stack"/>
+\<img src="[https://skillicons.dev/icons?i=react,vite,js,ts,tailwind,bootstrap,nodejs,express,mongodb,mysql,firebase,python,java,cpp,git,github,figma,postman,vercel,vscode&perline=10](https://skillicons.dev/icons?i=react,vite,js,ts,tailwind,bootstrap,nodejs,express,mongodb,mysql,firebase,python,java,cpp,git,github,figma,postman,vercel,vscode\&perline=10)" alt="Technology stack" />
 
-</div>
+\</div>
 
 ### Frontend Development
 
 - React.js
-- Next.js
-- TypeScript
-- JavaScript
-- Tailwind CSS
-- Bootstrap
+- JavaScript and TypeScript
+- HTML5 and CSS3
+- Tailwind CSS and Bootstrap
 - Vite
 
 ### Backend Development
 
 - Node.js
 - Express.js
-- REST APIs
-- Firebase
+- REST API development
+- Authentication and authorization
+- Backend integration and validation
 
-### Databases
+### Databases & Cloud
 
 - MongoDB
-- MySQL
 - Firebase Firestore
+- Firebase Authentication
+- MySQL
+- Cloud-connected application development
 
 ### Mobile Development
 
-- Capacitor
 - React-based mobile applications
+- Capacitor
 - Android application builds and deployment
 
 ### Tools & Workflow
@@ -237,97 +214,85 @@ My long-term vision is to build a trusted technology company that helps business
 - Git and GitHub
 - Figma
 - Postman
-- VS Code
+- Visual Studio Code
 - Vercel
 - Docker
 
-### Development Approach
+### How I Build Software
+
+\<div align="center">
 
 **Understand → Plan → Design → Build → Test → Improve → Deploy**
 
-I value user-centered design, reusable components, clear architecture, maintainability, and continuous improvement.
+\</div>
+
+I value clean architecture, reusable components, practical UI/UX design, reliable data handling, security, and continuous improvement.
 
 ---
 
 ## 📈 GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=biniamhabtamu&show_icons=true&theme=tokyonight&hide_border=true" alt="Biniam's GitHub statistics"/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=biniamhabtamu&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=biniamhabtamu\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" />
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biniamhabtamu&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=biniamhabtamu&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=biniamhabtamu\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used programming languages" />
 
-  <br/><br/>
+\<br/>\<br/>
 
-  <img src="https://streak-stats.demolab.com?user=biniamhabtamu&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+\<img src="[https://streak-stats.demolab.com?user=biniamhabtamu&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=biniamhabtamu\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" />
 
-</div>
+\</div>
 
 ---
 
 ## 🌱 Currently Learning & Improving
 
-- 🟢 Node.js and MongoDB backend development.
-- 🏗️ Software architecture and maintainable application design.
-- ☁️ Deployment, cloud services, and production reliability.
-- 🤖 Artificial intelligence and practical AI integrations.
-- 📱 Mobile application performance and user experience.
-- 🔐 Authentication, authorization, and application security.
-- 💼 Product development, sales, and understanding client needs.
+- 🟢 Building stronger backend applications with Node.js and Express.
+- 🍃 Deepening my MongoDB and database design skills.
+- 🏗️ Improving software architecture and maintainability.
+- 🔐 Strengthening application security and access control.
+- ☁️ Improving deployment and production reliability.
+- 🤖 Exploring practical AI integrations.
+- 📱 Enhancing mobile application performance and user experience.
+- 💼 Improving product development, sales, and client communication.
+
+I believe the best way to learn is to **build real projects, test assumptions, solve problems, and keep improving.**
 
 ---
 
-## 🎯 Goals
+## 🎯 My Mission
 
-- 🚀 Grow Dire Digital Solution into a trusted software business.
-- 💼 Build lasting relationships with real business clients.
-- 📱 Deliver reliable, production-ready mobile applications.
-- 🎓 Continue improving Fresh-Hub and its learning experience.
-- 🏢 Develop practical software for Ethiopian businesses.
-- 🌍 Reach more users through useful digital products.
-- 🤝 Contribute to the developer community and open-source projects.
-- 📚 Continue growing as both an engineer and an entrepreneur.
+- 🚀 Grow Dire Digital Solution into a trusted software company.
+- 💻 Build reliable, useful, and maintainable digital products.
+- 🎓 Improve access to educational resources through Fresh-Hub.
+- 🏢 Help Ethiopian businesses adopt practical digital solutions.
+- 📱 Deliver better web and mobile experiences.
+- 🤝 Build meaningful relationships with developers, entrepreneurs, and business owners.
+- 🌍 Contribute to technology that creates value beyond the screen.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm open to connecting with developers, entrepreneurs, business owners, and people building useful technology.
+Have a project idea, a business challenge, or an opportunity to collaborate? Let's connect.
 
-<div align="center">
+\<div align="center">
 
-  <a href="mailto:BiniamHabtamu320@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+\<a href="mailto\:BiniamHabtamu320\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Let](https://img.shields.io/badge/Email-Let)'s_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> \</a> \<a href="[https://linkedin.com/in/biniamhabtamu](https://linkedin.com/in/biniamhabtamu)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" /> \</a> \<a href="[https://github.com/biniamhabtamu](https://github.com/biniamhabtamu)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" /> \</a> \<a href="[https://x.com/biniamhabtamu](https://x.com/biniamhabtamu)"> \<img src="[https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge\&logo=x\&logoColor=white)" alt="X" /> \</a> \<a href="[https://instagram.com/biniamhabtamu](https://instagram.com/biniamhabtamu)"> \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" /> \</a>
 
-  <a href="https://linkedin.com/in/biniamhabtamu">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+📍 Ethiopia 🇪🇹
 
-  <a href="https://github.com/biniamhabtamu">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-
-  <a href="https://x.com/biniamhabtamu">
-    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-  </a>
-
-  <a href="https://instagram.com/biniamhabtamu">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-
-  <p>📍 Ethiopia 🇪🇹</p>
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-  <h3>💡 Think Big. Build Smart. Keep Growing.</h3>
+### 💡 Think Big. Build Smart. Keep Growing.
 
-  <p><em>"I don't just write code — I build software that solves real problems."</em></p>
+*“I don't just write code — I build software that solves real problems.”*
 
-  <p>⭐ Thanks for visiting my GitHub profile!</p>
+**Thanks for visiting my profile! ⭐**
 
-</div>
+\</div>
